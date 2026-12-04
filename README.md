@@ -69,9 +69,12 @@ Aprire il progetto in NetBeans 23. MAVEN gestirà automaticamente le dipendenze.
 Nel repository è disponibile la prima release del progetto. Per eseguire il file .jar è necessario scaricare ed installare l'ambiente Java. Puoi scaricarlo dal seguente link: [Java Downloads | Oracle](https://www.oracle.com/java/technologies/javase-downloads.html).  
 
 ## 📄 Documentazione
-Nel repository è presente l'intera documentazione redatta durante la progettazione e lo sviluppo del progetto. Questa include:
+Nel repository è presente l'intera documentazione redatta durante la progettazione e lo sviluppo del progetto:
 
-- Analisi dei requisiti
-- Diagrammi UML (casi d'uso, diagrammi delle classi, sequenze, ecc.)
-- Piano di sviluppo
-- Manuale tecnico in formato html
+- **Manuale tecnico online (GitHub Pages)**: [cupomeridio.github.io/rubrica-java-mvc](https://cupomeridio.github.io/rubrica-java-mvc/) *(generato automaticamente con Doxygen ad ogni push su `main`)*
+- **Generazione locale del manuale HTML**:
+  ```bash
+  doxygen Doxyfile
+  ```
+  I file generati saranno disponibili in `html/index.html`.
+- **Documentazione di progetto** (in `Documentazione/`): analisi dei requisiti, diagrammi UML (casi d'uso, diagrammi delle classi, sequenze, ecc.) e piano di sviluppo.
